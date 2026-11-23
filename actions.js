@@ -47,7 +47,7 @@ document.getElementById('q-add').addEventListener('click', () => {
   
   // Отмена и новая игра меняют историю очков и перерисовывают табло
   function changeHistory(action) {
-    if (action === 'undo') history.shift();
+    if (action === 'undo') history.pop();
     if (action === 'new') history = [];
     renderMatch();
   }
