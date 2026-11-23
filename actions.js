@@ -58,6 +58,16 @@ document.getElementById('q-add').addEventListener('click', () => {
   document.getElementById('name-a').addEventListener('input', renderMatch);
   document.getElementById('name-b').addEventListener('input', renderMatch);
   
+// Тема: светлая → тёмная → светлая ...
+const themeBtn = document.getElementById('theme-toggle');
+function applyTheme(dark) {
+  document.body.classList.toggle('dark', dark);
+  themeBtn.textContent = dark ? 'Светлая тема' : 'Тёмная тема';
+}
+themeBtn.addEventListener('click', () => {
+  applyTheme(!document.body.classList.contains('dark'));
+});
+
   // Первый запуск
   setInterval(renderQueue, 5000);
   renderMatch();

@@ -24,3 +24,36 @@ input { font: inherit; padding: 8px 10px; border: 2px solid #E5E1EC; border-radi
 .wait { color: #6B6B76; font-size: .9rem; }
 #q-msg { color: #D6336C; font-weight: 700; min-height: 1.2em; margin: 0 0 8px; }
 #next { background: #1F9D55; border-color: #1F9D55; }
+
+/* Тёмная тема */
+body.dark {
+    background: #14121A;
+    color: #EDEAF4;
+  }
+  body.dark section,
+  body.dark .player,
+  body.dark .now {
+    border-color: #3A3448;
+  }
+  body.dark .now {
+    border-color: #A77BFF;
+  }
+  body.dark button.ghost {
+    background: #14121A;
+    color: #C9B6FF;
+    border-color: #A77BFF;
+  }
+  body.dark input {
+    background: #1E1B26;
+    color: #EDEAF4;
+    border-color: #3A3448;
+  }
+  body.dark #q-list li {
+    border-bottom-color: #3A3448;
+  }
+  body.dark .wait {
+    color: #A9A3B8;
+  }
+  body.dark .pos {
+    color: #A77BFF;
+  }
